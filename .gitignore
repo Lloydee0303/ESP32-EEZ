@@ -1,0 +1,22 @@
+# Build artifacts
+*.o
+*.elf
+*.bin
+*.map
+
+# Arduino IDE
+build/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# EEZ Studio build cache
+.eez-project-build
